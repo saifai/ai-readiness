@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AI Practitioner · Mastering AI for Graduate Employability and Entrepreneurship · King Khalid University</title>
-<meta name="description" content="A proposal for King Khalid University graduates and alumni: the AI Practitioner credential, jointly signed by KKU, FLOW and the University at Buffalo, with a live app employers can open.">
+<meta name="description" content="A proposal for King Khalid University graduates and alumni: the AI Practitioner credential from FLOW, or jointly from FLOW and the University at Buffalo, with a live app employers can open.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="author" content="FLOW Management Consultancies">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AI Practitioner · A proposal for King Khalid University graduates and alumni">
-<meta property="og:description" content="A credential signed by KKU, FLOW and the University at Buffalo, and a live app employers can open.">
+<meta property="og:description" content="An AI Practitioner credential from FLOW, or jointly from FLOW and the University at Buffalo, and a live app employers can open.">
 <meta property="og:url" content="https://saifai.github.io/ai-readiness/kku-alumni/">
 <meta property="og:image" content="https://saifai.github.io/ai-readiness/assets/img/z-munira-1.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Mrs+Saint+Delafield&display=swap">
 <link rel="stylesheet" href="../assets/site.css">
 <style>
 /* Page-specific pieces for the alumni proposal. Everything else comes from site.css. */
@@ -38,9 +38,8 @@
 .ph-row .ph { min-height: 110px; aspect-ratio: 1; }
 
 /* Credential: certificate and badge side by side */
-.cert { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); gap: 18px; width: 100%; }
-.cert .ph:first-child { aspect-ratio: 3 / 2; }
-.cert .ph:last-child { aspect-ratio: 1; align-self: center; }
+.cert { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; width: 100%; }
+.cert { gap: 28px; padding-top: 10px; }
 .tag2 { font-family: var(--f-data); font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--jacaranda); }
 .card .tag2 + h3 { margin-top: -2px; }
 .lvl { border-top: 3px solid var(--jacaranda); }
@@ -60,7 +59,7 @@ td b { font-weight: 600; }
 
 /* Pathway cards */
 .pw .ph { min-height: 70px; aspect-ratio: auto; padding: 12px; }
-.callout { width: 100%; max-width: 900px; align-self: center; display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 20px 28px; align-items: center; background: var(--jacaranda-soft); border-left: 4px solid var(--jacaranda); border-radius: 6px; padding: 22px 26px; }
+.callout { width: 100%; max-width: 900px; align-self: center; display: block; background: var(--jacaranda-soft); border-left: 4px solid var(--jacaranda); border-radius: 6px; padding: 22px 26px; }
 .callout h3 { margin-bottom: 6px; }
 .callout .ph { min-height: 120px; background-color: var(--sheet); }
 
@@ -80,10 +79,54 @@ td b { font-weight: 600; }
 .asks li::before { content: "0" counter(a); display: block; font-family: var(--f-data); font-size: 0.78rem; color: var(--jacaranda); margin-bottom: 4px; }
 .asks b { font-family: var(--f-display); font-weight: 400; font-size: 1.15rem; display: block; margin-bottom: 2px; }
 
+/* Certificate mockups: always printed paper, in both themes */
+.certdoc { --c-ink: #1d1d1f; --c-mute: #5b5f66; --c-line: #c9b27c; background: #fffdf8; color: var(--c-ink); border-radius: 6px; padding: 10px; box-shadow: 0 1px 2px rgb(0 0 0 / .08), 0 8px 24px rgb(0 0 0 / .08); position: relative; }
+.certdoc .in { border: 1.5px solid var(--c-line); outline: 1px solid var(--c-line); outline-offset: -6px; border-radius: 3px; padding: 22px 22px 18px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; height: 100%; }
+.certdoc .logos { display: flex; align-items: center; justify-content: center; gap: 18px; height: 46px; margin-bottom: 6px; }
+.certdoc .logos img { height: 100%; width: auto; }
+.certdoc img, .vpage img { width: auto; border: 0; border-radius: 0; background: none; }
+.certdoc .logos .flow { height: 32px; }
+.certdoc .logos .sep { width: 1px; height: 34px; background: var(--c-line); }
+.certdoc .k { font-family: var(--f-data); font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--c-mute); }
+.certdoc .t { font-family: var(--f-display); font-size: 1.55rem; line-height: 1.15; color: #0d3b26; }
+.certdoc .nm { font-family: var(--f-display); font-size: 1.15rem; border-bottom: 1px solid var(--c-line); padding: 0 12px 2px; margin-top: 2px; }
+.certdoc p { font-size: 0.78rem; line-height: 1.45; color: var(--c-mute); max-width: 34ch; }
+.certdoc .sigs { display: flex; justify-content: center; gap: 22px; width: 100%; margin-top: auto; padding-top: 10px; }
+.certdoc .sig { flex: 1; max-width: 150px; font-size: 0.64rem; color: var(--c-mute); line-height: 1.35; }
+.certdoc .sig i { display: block; font-family: "Mrs Saint Delafield", cursive; font-style: normal; font-size: 1.5rem; line-height: 1; color: #1f2f5a; border-bottom: 1px solid var(--c-mute); padding-bottom: 2px; margin-bottom: 4px; }
+.certdoc .id { font-family: var(--f-data); font-size: 0.58rem; color: var(--c-mute); letter-spacing: 0.04em; margin-top: 8px; }
+.certdoc .opt { position: absolute; top: -10px; left: 16px; font-family: var(--f-data); font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--jacaranda); color: #fff; padding: 3px 8px; border-radius: 3px; }
+
+/* Verification page mockup */
+.vpage { background: #fff; color: #1d1d1f; border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; box-shadow: 0 8px 24px rgb(0 0 0 / .08); font-size: 0.82rem; }
+.vpage .bar { display: flex; align-items: center; gap: 6px; background: #eef0f2; padding: 8px 10px; border-bottom: 1px solid #dde0e4; }
+.vpage .bar b { width: 9px; height: 9px; border-radius: 50%; background: #c9cdd2; flex: none; }
+.vpage .bar span { flex: 1; margin-left: 6px; background: #fff; border-radius: 5px; padding: 3px 10px; font-family: var(--f-data); font-size: 0.66rem; color: #5b5f66; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.vpage .body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 12px; }
+.vpage .ok { display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; background: #e3f4ea; color: #12603c; font-weight: 600; font-size: 0.72rem; padding: 3px 9px; border-radius: 99px; }
+.vpage .who { display: flex; justify-content: space-between; gap: 12px; align-items: flex-end; }
+.vpage .who strong { display: block; font-family: var(--f-display); font-weight: 400; font-size: 1.2rem; line-height: 1.2; }
+.vpage .who small { color: #5b5f66; }
+.vpage .who img { height: 22px; opacity: .85; }
+.vpage .app { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 12px; align-items: center; border: 1px solid #e3e5e8; border-radius: 8px; padding: 8px; }
+.vpage .app img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: 5px; display: block; }
+.vpage .app a { color: #12603c; font-weight: 600; font-size: 0.75rem; }
+.vpage .lab { font-family: var(--f-data); font-size: 0.6rem; letter-spacing: 0.12em; text-transform: uppercase; color: #5b5f66; }
+.vpage ul.sk { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 5px 14px; }
+.vpage ul.sk li { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px solid #eceef0; padding-bottom: 4px; font-size: 0.74rem; }
+.vpage ul.sk em { font-style: normal; color: #12603c; font-weight: 600; white-space: nowrap; }
+
+/* Partner logos on the pathway cards */
+.pw .logo { height: 70px; display: flex; align-items: center; justify-content: flex-start; margin-bottom: 4px; }
+.pw .logo img { max-height: 100%; max-width: 160px; width: auto; }
+.pw .logo.wide img { max-height: 52px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pw .logo img { background: #fff; border-radius: 6px; padding: 6px 8px; } }
+:root[data-theme="dark"] .pw .logo img { background: #fff; border-radius: 6px; padding: 6px 8px; }
+@media (max-width: 520px) { .vpage ul.sk { grid-template-columns: 1fr; } .certdoc .in { padding: 18px 14px 14px; } }
+
 @media (max-width: 820px) {
   .brief li { grid-template-columns: 1fr; }
   .cert, .cvwrap, .callout, .asks { grid-template-columns: 1fr; }
-  .cert .ph:last-child { max-width: 220px; justify-self: center; }
   .ph-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .tbl table { min-width: 640px; }
   .tbl.sched table { min-width: 0; }
@@ -99,7 +142,7 @@ td b { font-weight: 600; }
   <div class="eyebrow">Proposal for King Khalid University · Graduates and alumni</div>
   <span class="pname">Mastering AI for Graduate Employability and Entrepreneurship</span>
   <h1 class="pname-h1">Every graduate leaves with a credential employers can verify, and a live app that proves it</h1>
-  <p class="lede">The AI Practitioner credential, jointly signed by King Khalid University, FLOW and the University at Buffalo. For KKU graduates and alumni from any faculty, including those already working.</p>
+  <p class="lede">The AI Practitioner credential, in two options: from FLOW, or jointly from FLOW and the University at Buffalo. For KKU graduates and alumni from any faculty, including those already working.</p>
   <div class="cta">
     <a class="btn lg" href="#credential">See the credential</a>
     <a class="btn lg ghost" href="https://saifai.github.io/kku-ai-hackathon-report/" target="_blank" rel="noopener">See what KKU students built ↗</a>
@@ -108,11 +151,10 @@ td b { font-weight: 600; }
   <div class="brief">
     <h2>The 2-minute version</h2>
     <ol>
-      <li><a href="#credential">The credential</a><span><b>AI Practitioner</b>, jointly signed by KKU, FLOW and the University at Buffalo, with a University at Buffalo digital badge.</span></li>
+      <li><a href="#credential">The credential</a><span><b>AI Practitioner</b>, in two options: a FLOW certificate, or a joint FLOW and University at Buffalo certificate that adds a University at Buffalo AI programme.</span></li>
       <li><a href="#cv">On their CV</a><span>A credential line employers can verify in one click, linked to the graduate's live app.</span></li>
       <li><a href="#strategy">KKU Strategy 2030</a><span>Delivers on seven KKU 2030 initiatives, each with a KPI KKU can report on.</span></li>
       <li><a href="#leads">Where it leads</a><span>20 paid internships for KKU alumni per 1,000 participants, plus scholarships to Buffalo, project-based learning internships at CTIF Global Capsule universities, and places in an international master's.</span></li>
-      <li><a href="#cost">Investment</a><span>Three funding options, from a KKU-funded cohort to free access with a paid credential.</span></li>
       <li><a href="#who">Who it's for</a><span>KKU graduates and alumni from any faculty, including those already working. No coding background needed.</span></li>
       <li><a href="#why">Why this one</a><span>Live Q&amp;A with leaders of AI-first businesses, assessed as part of the credential. Delivered with KKU since 2024.</span></li>
       <li><a href="#runs">How it runs</a><span>The AI Intensive, then the AI Global Leaders Summit and three months of support. Online, cohorts of up to 1,000, a new intake every quarter.</span></li>
@@ -126,7 +168,6 @@ td b { font-weight: 600; }
   <li><a href="#cv">On Their CV</a></li>
   <li><a href="#strategy">KKU 2030</a></li>
   <li><a href="#leads">Where It Leads</a></li>
-  <li><a href="#cost">Investment</a></li>
   <li><a href="#who">Who It's For</a></li>
   <li><a href="#why">Why This One</a></li>
   <li><a href="#runs">How It Runs</a></li>
@@ -139,12 +180,55 @@ td b { font-weight: 600; }
   <div class="stack col">
     <div class="eyebrow">01 · The credential</div>
     <h2>AI Practitioner: proof a graduate can turn a real problem into a working AI solution</h2>
-    <p class="muted">Jointly signed by King Khalid University, FLOW and the University at Buffalo School of Management, with a University at Buffalo digital badge.</p>
+    <p class="muted">Two options, one foundation. Option 2 adds an AI programme from the University at Buffalo, New York, USA, and a joint certificate.</p>
   </div>
   <div class="cert">
-    <div class="ph">Certificate mockup<small>KKU, FLOW and University at Buffalo logos and three signatures</small></div>
-    <div class="ph">Digital badge<small>University at Buffalo</small></div>
+    <figure class="certdoc" aria-label="Sample Option 1 certificate, issued by FLOW">
+      <span class="opt">Option 1 · Sample</span>
+      <div class="in">
+        <div class="logos"><img class="flow" src="../assets/img/flow-logo-dark.png" alt="FLOW"></div>
+        <div class="k">Certificate</div>
+        <div class="t">AI Practitioner</div>
+        <div class="k">Awarded to</div>
+        <div class="nm">Munira Mansour Alqahtani</div>
+        <p>For turning a real business problem into a working AI application, assessed in six practical skills.</p>
+        <div class="sigs">
+          <div class="sig"><i>Sai Blackbyrn</i>Sai C N G Blackbyrn<br>FLOW Management Consultancies</div>
+        </div>
+        <div class="id">Credential ID AIP-0142 · Verify online</div>
+      </div>
+    </figure>
+    <figure class="certdoc" aria-label="Sample Option 2 certificate, issued jointly by FLOW and the University at Buffalo">
+      <span class="opt">Option 2 · Sample</span>
+      <div class="in">
+        <div class="logos"><img class="flow" src="../assets/img/flow-logo-dark.png" alt="FLOW"><span class="sep"></span><img src="../assets/img/ub-logo.svg" alt="University at Buffalo"></div>
+        <div class="k">Joint certificate</div>
+        <div class="t">AI Practitioner</div>
+        <div class="k">Awarded to</div>
+        <div class="nm">Munira Mansour Alqahtani</div>
+        <p>For turning a real business problem into a working AI application, and completing the University at Buffalo AI programme.</p>
+        <div class="sigs">
+          <div class="sig"><i>Sai Blackbyrn</i>Sai C N G Blackbyrn<br>FLOW Management Consultancies</div>
+          <div class="sig"><i>&nbsp;</i>Authorised signatory<br>University at Buffalo</div>
+        </div>
+        <div class="id">Credential ID AIP-0142 · Verify online</div>
+      </div>
+    </figure>
   </div>
+
+  <h3 class="sub">Two certification options</h3>
+  <div class="tbl price">
+    <table>
+      <thead><tr><th scope="row"></th><th scope="col">Option 1 · FLOW</th><th scope="col">Option 2 · FLOW + University at Buffalo</th></tr></thead>
+      <tbody>
+        <tr><td><b>Programme</b></td><td>The full FLOW AI Shift programme</td><td>Everything in Option 1, plus an additional AI programme from the University at Buffalo</td></tr>
+        <tr><td><b>Certificate</b></td><td>AI Practitioner certificate issued by FLOW</td><td>Joint AI Practitioner certificate issued by FLOW and the University at Buffalo</td></tr>
+        <tr><td><b>Capabilities</b></td><td>AI building, problem-solving, evaluation, communication, entrepreneurship and leadership</td><td>Everything in Option 1, enhanced by the additional University at Buffalo AI learning</td></tr>
+        <tr><td><b>Assessment</b></td><td>FLOW practical assessments and project demonstration</td><td>FLOW assessments plus the University at Buffalo programme requirements</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small">Both options include the AI Intensive, the AI Global Leaders Summit, three months of support and 12 months on the FLOW Incubator learning platform.</p>
 
   <h3 class="sub">What it verifies</h3>
   <div class="tbl">
@@ -155,7 +239,7 @@ td b { font-weight: 600; }
         <tr><td><b>Builds a working solution</b></td><td>Builds and publishes a live app with AI</td><td>It works, matches the brief and runs on a phone</td></tr>
         <tr><td><b>Judges and improves AI output</b></td><td>Tests the app, finds what's wrong and fixes it</td><td>Test log and improvement review</td></tr>
         <tr><td><b>Communicates the result</b></td><td>Presents the problem, the solution and its impact</td><td>Demo Day presentation scored by a panel</td></tr>
-        <tr><td><b>AI for business and leadership</b></td><td>AI strategy, responsible use and leading with AI, taught by University at Buffalo faculty</td><td>Applied assignment</td></tr>
+        <tr><td><b>AI for business and leadership</b></td><td>AI strategy, responsible use and leading with AI. Option 2 adds the University at Buffalo AI programme</td><td>Applied assignment</td></tr>
         <tr><td><b>Learns from leaders and applies it</b></td><td>Questions industry and AI leaders live, then uses what they learn in their project</td><td>Leaders score the quality of the questions and how the answers are applied</td></tr>
       </tbody>
     </table>
@@ -175,14 +259,13 @@ td b { font-weight: 600; }
     <div class="card lvl">
       <span class="tag2">Every graduate receives</span>
       <ul>
-        <li>The jointly signed certificate</li>
-        <li>A University at Buffalo digital badge for LinkedIn</li>
+        <li>The certificate for their option: FLOW, or joint FLOW and University at Buffalo</li>
         <li>A personal verification page</li>
         <li>12 months on the FLOW Incubator learning platform</li>
       </ul>
     </div>
   </div>
-  <p class="small">Awarded after the third monthly support session, once all six skills have been assessed. <mark class="tbc">Total live hours</mark></p>
+  <p class="small">Awarded after the third monthly support session, once all six skills have been assessed. Option 2 also requires completing the University at Buffalo programme.</p>
 </section>
 
 <!-- 2. On their CV -->
@@ -194,16 +277,27 @@ td b { font-weight: 600; }
   </div>
   <div class="cvwrap">
     <div class="cv">
-      <div class="k">Licences and certifications <mark class="tbc">Sample: confirm Munira's permission</mark></div>
+      <div class="k">Licences and certifications · Sample</div>
       <div class="name">AI Practitioner</div>
-      <div class="iss">King Khalid University × FLOW × University at Buffalo · 2027</div>
+      <div class="iss">FLOW (Option 1), or FLOW × University at Buffalo (Option 2)</div>
       <p>Built and published an invoice tool for small businesses that calculates Saudi VAT and totals in SAR, in Arabic and English.</p>
-      <div class="ver">Verify: <mark class="tbc">verification link</mark></div>
+      <div class="ver">Verify online ↗</div>
     </div>
     <div class="sees">
-      <div class="ph">Verification page<small>What an employer sees after clicking the link</small></div>
+      <figure class="vpage" aria-label="Sample verification page an employer sees">
+        <div class="bar"><b></b><b></b><b></b><span>Verification page · AIP-0142</span></div>
+        <div class="body">
+          <span class="ok">✓ Verified credential</span>
+          <div class="who"><div><strong>Munira Mansour Alqahtani</strong><small>AI Practitioner · Issued by FLOW</small></div><img src="../assets/img/flow-logo-dark.png" alt="FLOW"></div>
+          <div class="app"><img src="../assets/img/z-munira-1.jpg" alt="Invoice Maker app"><div><div class="lab">Live app</div><b>Invoice Maker</b><br><small>Saudi VAT and SAR totals, Arabic and English</small><br><a href="https://aishifttraining.github.io/munira-invoice-maker/" target="_blank" rel="noopener">Open the app ↗</a></div></div>
+          <div><div class="lab">The brief</div><small>Small businesses need a quick way to issue VAT-correct invoices in Arabic and English.</small></div>
+          <div><div class="lab">Assessed skills</div>
+            <ul class="sk"><li>Frames the problem<em>✓ Passed</em></li><li>Builds a solution<em>✓ Passed</em></li><li>Improves AI output<em>✓ Passed</em></li><li>Communicates<em>✓ Passed</em></li><li>AI for business<em>✓ Passed</em></li><li>Learns from leaders<em>✓ Passed</em></li></ul>
+          </div>
+        </div>
+      </figure>
       <ul>
-        <li>The graduate's name, credential and the three issuing institutions</li>
+        <li>The graduate's name, credential and the issuing institutions</li>
         <li>Their live app, which opens on any phone</li>
         <li>The brief they wrote, and their scores on all six skills</li>
       </ul>
@@ -232,19 +326,19 @@ td b { font-weight: 600; }
   <div class="stack col">
     <div class="eyebrow">03 · KKU Strategy 2030</div>
     <h2>Built to deliver KKU's 2030 strategy, with a KPI for each initiative</h2>
-    <p class="muted">Each part of the programme maps to an initiative in the university's 2030 strategy, so KKU can report on all of them. <mark class="tbc">Check initiative numbers against the July 2025 updated strategy</mark></p>
+    <p class="muted">Each part of the programme maps to an initiative in the university's 2030 strategy, so KKU can report on all of them.</p>
   </div>
   <div class="tbl">
     <table>
       <thead><tr><th scope="col">KKU 2030 initiative</th><th scope="col">What the programme does</th><th scope="col">KPI</th></tr></thead>
       <tbody>
-        <tr><td><b>1.5</b> Embed micro-credentials</td><td>The AI Practitioner credential, co-signed by KKU</td><td>Credentials awarded</td></tr>
+        <tr><td><b>1.5</b> Embed micro-credentials</td><td>The AI Practitioner credential, from FLOW or jointly from FLOW and the University at Buffalo</td><td>Credentials awarded</td></tr>
         <tr><td><b>1.8</b> Career services and links to industry</td><td>Verified CV evidence, sessions with industry leaders, paid internships</td><td>Internships created; graduates reporting a job outcome</td></tr>
         <tr><td><b>1.9</b> Alumni engagement</td><td>Cohorts for graduates and alumni, 12 months on the learning platform</td><td>Alumni enrolled; active platform users</td></tr>
         <tr><td><b>1.3</b> International exposure</td><td>University at Buffalo scholarships, CTIF Global Capsule project internships, Chiang Mai master's places</td><td>International placements</td></tr>
         <tr><td><b>2.4</b> Entrepreneurship</td><td>Alumni build a first working version of their business idea</td><td>Ventures launched</td></tr>
         <tr><td><b>3.1</b> Lifelong learning</td><td>12 months of FLOW Incubator programmes in mindset, leadership and entrepreneurship</td><td>Learning hours completed</td></tr>
-        <tr><td><b>Objective 6</b> Diversify revenue</td><td>A fee-based credential (see <a href="#cost">Investment</a>)</td><td>Self-generated revenue</td></tr>
+        <tr><td><b>Objective 6</b> Diversify revenue</td><td>A fee-based credential</td><td>Self-generated revenue</td></tr>
       </tbody>
     </table>
   </div>
@@ -257,25 +351,25 @@ td b { font-weight: 600; }
     <h2>Paid jobs for KKU alumni, and international pathways for the best graduates</h2>
   </div>
   <div class="phases">
-    <div><span class="d">Every graduate</span><b>The credential</b><p>The jointly signed certificate, the University at Buffalo badge and 12 months on the FLOW Incubator learning platform.</p></div>
+    <div><span class="d">Every graduate</span><b>The credential</b><p>The certificate for their option, a personal verification page and 12 months on the FLOW Incubator learning platform.</p></div>
     <div><span class="d">Paid internships</span><b>20 per 1,000 participants</b><p>FLOW hires KKU alumni as paid interns to help deliver each cohort. They come from graduates who completed earlier FLOW programmes and built projects.</p></div>
     <div><span class="d">With Distinction</span><b>An international pathway</b><p>The top performers can be offered one of the three pathways below.</p></div>
   </div>
   <div class="obs three pw">
     <div class="card">
-      <div class="ph">University at Buffalo logo</div>
+      <div class="logo"><img src="../assets/img/ub-logo.svg" alt="University at Buffalo"></div>
       <span class="tag2">University at Buffalo</span>
       <h3>Leadership scholarships</h3>
       <p>Full scholarships to the Global Leadership programme at the School of Management's Center for Leadership and Global Impact, including an in-person visit to Buffalo for graduation.</p>
     </div>
     <div class="card">
-      <div class="ph">CTIF Global Capsule logo</div>
+      <div class="logo"><img src="../assets/img/ctif-gc-logo.png" alt="CTIF Global Capsule"></div>
       <span class="tag2">CTIF Global Capsule (CGC)</span>
       <h3>3-month project internships</h3>
       <p>A project-based learning placement on a real project at one of the universities in the CTIF Global Capsule consortium.</p>
     </div>
     <div class="card">
-      <div class="ph">Chiang Mai University logo</div>
+      <div class="logo wide"><img src="../assets/img/cmu-logo.svg" alt="Chiang Mai University"></div>
       <span class="tag2">Chiang Mai University, Thailand</span>
       <h3>An international master's</h3>
       <p>A place in the 2-year international master's degree FLOW is developing with Chiang Mai University.</p>
@@ -286,35 +380,13 @@ td b { font-weight: 600; }
       <h3>Already under way</h3>
       <p>Four KKU scholars from the FLOW leadership and employability camp are in the University at Buffalo's Global Leadership programme now, earning Buffalo micro-credentials.</p>
     </div>
-    <div class="ph">Photo<small>The four KKU scholars</small></div>
   </div>
 </section>
 
-<!-- 5. Investment -->
-<section id="cost">
+<!-- 5. Who it's for -->
+<section id="who">
   <div class="stack col">
-    <div class="eyebrow">05 · Investment</div>
-    <h2>For everything above, KKU chooses how it's funded</h2>
-    <p class="muted">Every option includes the full programme, the jointly signed credential, the University at Buffalo badge, 12 months on the learning platform, and the internships and pathways.</p>
-  </div>
-  <div class="tbl price">
-    <table>
-      <thead><tr><th scope="row"></th><th scope="col">A · KKU-funded cohort</th><th scope="col">B · Free taster, paid programme</th><th scope="col">C · Free access, paid credential</th></tr></thead>
-      <tbody>
-        <tr><td><b>Who pays</b></td><td>KKU</td><td>Participants</td><td>Participants</td></tr>
-        <tr><td><b>Free for participants</b></td><td>Everything</td><td>A 1-day taster for all alumni</td><td>All live sessions and the learning platform</td></tr>
-        <tr><td><b>Paid</b></td><td class="amt">USD 280 per participant <mark class="tbc">confirm</mark><br><small class="muted">minimum 1,000 participants</small></td><td class="amt"><mark class="tbc">Price</mark><br><small class="muted">for the full programme</small></td><td class="amt"><mark class="tbc">Price</mark><br><small class="muted">for assessment and the credential</small></td></tr>
-        <tr><td><b>Best for</b></td><td>The fastest start and the widest reach</td><td>Broad interest, committed participants</td><td>The most reach, the lowest barrier</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="small">Options B and C bring fee income that supports KKU's revenue diversification objective. <mark class="tbc">Revenue share</mark></p>
-</section>
-
-<!-- 6. Who it's for -->
-<section id="who" class="alt">
-  <div class="stack col">
-    <div class="eyebrow">06 · Who it's for</div>
+    <div class="eyebrow">05 · Who it's for</div>
     <h2>KKU graduates and alumni from any faculty, including those already working</h2>
     <p class="muted">No coding background needed. Participants bring a laptop and an idea from their field or their workplace.</p>
   </div>
@@ -326,10 +398,10 @@ td b { font-weight: 600; }
   <p class="small">Everyone takes a skills check at the start and at the end, so KKU can see the improvement.</p>
 </section>
 
-<!-- 7. Why this one -->
-<section id="why">
+<!-- 6. Why this one -->
+<section id="why" class="alt">
   <div class="stack col">
-    <div class="eyebrow">07 · Why this one</div>
+    <div class="eyebrow">06 · Why this one</div>
     <h2>Graduates learn from leaders of AI-first businesses, and what they learn counts toward the credential</h2>
     <p class="muted">The AI Global Leaders Summit brings founders and AI technical leads of companies with multi-million-dollar annual revenue, from technology companies and from ordinary businesses that built AI into how they work.</p>
   </div>
@@ -340,9 +412,6 @@ td b { font-weight: 600; }
     <div><b>Live</b><span>Q&amp;A, assessed</span></div>
   </div>
   <p class="small">Each speaker covers what they built and its impact, then takes questions. The leaders score the quality of each participant's questions, and how they apply the answers in their project.</p>
-  <div class="ph-row">
-    <div class="ph">Speaker</div><div class="ph">Speaker</div><div class="ph">Speaker</div><div class="ph">Speaker</div>
-  </div>
 
   <h3 class="sub">Delivered with KKU since 2024</h3>
   <div class="timeline">
@@ -351,13 +420,12 @@ td b { font-weight: 600; }
     <div><span class="d">2026</span><p>Camp, and the AI Intensive: 39 live apps</p></div>
     <div><span class="d">November 2026</span><p>Four KKU scholars at the University at Buffalo</p></div>
   </div>
-  <div class="ph" style="min-height: 180px">Photos<small>Camp and AI Intensive</small></div>
 </section>
 
-<!-- 8. How it runs -->
-<section id="runs" class="alt">
+<!-- 7. How it runs -->
+<section id="runs">
   <div class="stack col">
-    <div class="eyebrow">08 · How it runs</div>
+    <div class="eyebrow">07 · How it runs</div>
     <h2>A live build session, a supported build week, and a Demo Day with a working app</h2>
     <p class="muted">Then the AI Global Leaders Summit and three months of support, all online. At KKU, students built their apps in three days. The alumni programme gives them a full five-day build week.</p>
   </div>
@@ -371,7 +439,8 @@ td b { font-weight: 600; }
         <tr><td>AI Intensive · Demo Day</td><td><b>Every participant submits a live, working application a business would find useful.</b> Every project is scored, and the best are demonstrated live.</td></tr>
         <tr><td>Next</td><td><b>AI Global Leaders Summit.</b> 2 days online, 3 hours a day, with live Q&amp;A.</td></tr>
         <tr><td>Months 1–3</td><td><b>Monthly support sessions.</b> 90 minutes online, once a month. Participants bring a job interview, a project or a business idea and get practical advice.</td></tr>
-        <tr class="award"><td>After month 3</td><td><b>The AI Practitioner credential is awarded.</b></td></tr>
+        <tr><td>Option 2</td><td><b>University at Buffalo AI programme.</b> Completing its additional assessment requirements.</td></tr>
+        <tr class="award"><td>After month 3</td><td><b>The AI Practitioner credential is awarded,</b> once the requirements for the chosen option are complete.</td></tr>
         <tr><td>12 months</td><td>Access to the FLOW Incubator learning platform: mindset, leadership and entrepreneurship programmes.</td></tr>
       </tbody>
     </table>
@@ -380,46 +449,46 @@ td b { font-weight: 600; }
     <div><b>Online</b><span>every part of the programme</span></div>
     <div><b>2 per 100</b><span>paid interns supporting participants</span></div>
     <div><b>1,000</b><span>participants per cohort, at most</span></div>
-    <div><b>Quarterly</b><span>a new intake <mark class="tbc">first cohort date</mark></span></div>
+    <div><b>Quarterly</b><span>a new intake</span></div>
   </div>
   <p class="small">Led by Sai C N G Blackbyrn and the FLOW team that ran the KKU AI Intensive. An AI assistant handles routine questions.</p>
 </section>
 
-<!-- 9. Working together -->
-<section id="together">
+<!-- 8. Working together -->
+<section id="together" class="alt">
   <div class="stack col">
-    <div class="eyebrow">09 · Working together</div>
+    <div class="eyebrow">08 · Working together</div>
     <h2>Run through KKU's formal channels, so it continues whoever holds each role</h2>
   </div>
   <div class="tbl">
     <table>
       <thead><tr><th scope="col"></th><th scope="col" class="tick">KKU</th><th scope="col" class="tick">FLOW</th><th scope="col" class="tick">University at Buffalo</th></tr></thead>
       <tbody>
-        <tr><td>Approval and governance</td><td class="tick">✓</td><td class="tick"></td><td class="tick"></td></tr>
+        <tr><td>Approval and governance</td><td class="tick">✓</td><td class="tick"></td><td class="tick">As applicable</td></tr>
         <tr><td>Registration and communication with alumni</td><td class="tick">✓</td><td class="tick">Supports</td><td class="tick"></td></tr>
         <tr><td>Programme delivery and learning platform</td><td class="tick"></td><td class="tick">✓</td><td class="tick"></td></tr>
-        <tr><td>AI for business and leadership module</td><td class="tick"></td><td class="tick"></td><td class="tick">✓</td></tr>
+        <tr><td>Additional AI programme (Option 2)</td><td class="tick"></td><td class="tick"></td><td class="tick">✓</td></tr>
         <tr><td>Hiring and managing interns</td><td class="tick">Nominates</td><td class="tick">✓</td><td class="tick"></td></tr>
-        <tr><td>Assessment</td><td class="tick">Panel member</td><td class="tick">✓</td><td class="tick">✓</td></tr>
-        <tr><td>Signing the certificate</td><td class="tick">✓</td><td class="tick">✓</td><td class="tick">✓</td></tr>
-        <tr><td>Scholarships</td><td class="tick"></td><td class="tick">Selects</td><td class="tick">✓</td></tr>
+        <tr><td>Assessment</td><td class="tick">Panel member</td><td class="tick">✓</td><td class="tick">Option 2 programme</td></tr>
+        <tr><td>Issuing the certificate</td><td class="tick">Supports</td><td class="tick">✓</td><td class="tick">Option 2, jointly with FLOW</td></tr>
+        <tr><td>Scholarships</td><td class="tick"></td><td class="tick">Selects</td><td class="tick">As applicable</td></tr>
       </tbody>
     </table>
   </div>
   <p class="small"><b>After every cohort, KKU receives a report:</b> registrations, completion, credentials awarded, Distinctions, interns hired and a portfolio of the apps built. Follow-ups at 3 and 6 months cover jobs and ventures.</p>
 </section>
 
-<!-- 10. Next step -->
-<section id="decide" class="alt closing">
+<!-- 9. Next step -->
+<section id="decide" class="closing">
   <div class="stack col">
-    <div class="eyebrow">10 · Next step</div>
+    <div class="eyebrow">09 · Next step</div>
     <h2>Four decisions would let us start the first cohort</h2>
   </div>
   <ol class="asks">
     <li><b>Which group to start with</b>Recent graduates, working alumni or alumni with a business idea</li>
-    <li><b>Which funding option</b>A, B or C</li>
+    <li><b>Which certificate</b>FLOW, joint FLOW and University at Buffalo, or both as a participant choice</li>
     <li><b>Pilot size and start date</b>How many participants, and when</li>
-    <li><b>Which KKU office owns it</b>And who signs the certificates for KKU</li>
+    <li><b>Which KKU office owns it</b>And confirming the University at Buffalo programme and joint certificate for Option 2</li>
   </ol>
   <p class="sig">Contact: Mynoo Maryel · <a href="mailto:mynoo@mynoomaryel.com">mynoo@mynoomaryel.com</a></p>
   <div class="cta">
